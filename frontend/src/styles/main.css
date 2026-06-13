@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.chat-message {
+  @apply p-3 rounded-lg mb-2 max-w-[85%];
+}
+
+.chat-message.user {
+  @apply bg-blue-600 ml-auto;
+}
+
+.chat-message.assistant {
+  @apply bg-gray-700 mr-auto;
+}
+
+.chat-message pre {
+  @apply bg-gray-800 p-2 rounded text-sm overflow-x-auto mt-2;
+}
+
+.indicator-btn {
+  @apply px-3 py-1 rounded text-sm transition-colors;
+}
+
+.indicator-btn.active {
+  @apply bg-blue-600 text-white;
+}
+
+.indicator-btn:not(.active) {
+  @apply bg-gray-700 text-gray-300 hover:bg-gray-600;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 3px;
+}
